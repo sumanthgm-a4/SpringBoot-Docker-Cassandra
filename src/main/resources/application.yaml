@@ -1,0 +1,10 @@
+spring:
+    application:
+        name: springboot-cassandra-docker
+    
+    cassandra:
+        contact-points: ${SPRING_DATA_CASSANDRA_CONTACT_POINTS:cassandra}
+        port: ${SPRING_DATA_CASSANDRA_PORT:9042}
+        keyspace-name: ${SPRING_DATA_CASSANDRA_KEYSPACE_NAME:mykeyspace}
+        schema-action: ${SPRING_DATA_CASSANDRA_SCHEMA_ACTION:create_if_not_exists}
+        local-datacenter: datacenter1
